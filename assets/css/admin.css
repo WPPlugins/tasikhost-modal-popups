@@ -1,0 +1,145 @@
+.mpth-admin-wrap {
+	max-width: 960px;
+	margin-top: 20px;
+}
+
+.mpth-header {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #2271b1;
+	border-radius: 6px;
+	padding: 18px 22px;
+	margin-bottom: 18px;
+}
+
+.mpth-header h1 {
+	margin: 0 0 6px;
+	font-size: 22px;
+	font-weight: 600;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.mpth-version {
+	display: inline-block;
+	background: #f0f6fc;
+	color: #2271b1;
+	border: 1px solid #c5d9ed;
+	font-size: 12px;
+	font-weight: 600;
+	padding: 2px 8px;
+	border-radius: 999px;
+}
+
+.mpth-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 18px 22px;
+	margin-bottom: 18px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.mpth-card-title {
+	margin: 0 0 10px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #f0f0f1;
+	font-size: 16px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.mpth-radio-group label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin-right: 22px;
+	margin-bottom: 6px;
+	cursor: pointer;
+}
+
+.mpth-media-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.mpth-banner-preview {
+	margin-top: 12px;
+	padding: 10px;
+	background: #f6f7f7;
+	border: 1px dashed #c3c4c7;
+	border-radius: 6px;
+	display: inline-block;
+	max-width: 100%;
+}
+
+.mpth-banner-preview img {
+	display: block;
+	max-width: 340px;
+	max-height: 240px;
+	width: auto;
+	height: auto;
+	border-radius: 4px;
+}
+
+/* Toggle Switch */
+.mpth-switch {
+	position: relative;
+	display: inline-block;
+	width: 46px;
+	height: 24px;
+	vertical-align: middle;
+}
+
+.mpth-switch input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.mpth-slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #c3c4c7;
+	transition: 0.25s;
+	border-radius: 24px;
+}
+
+.mpth-slider:before {
+	position: absolute;
+	content: "";
+	height: 18px;
+	width: 18px;
+	left: 3px;
+	bottom: 3px;
+	background-color: #ffffff;
+	transition: 0.25s;
+	border-radius: 50%;
+}
+
+.mpth-switch input:checked + .mpth-slider {
+	background-color: #2271b1;
+}
+
+.mpth-switch input:checked + .mpth-slider:before {
+	transform: translateX(22px);
+}
+
+.mpth-inline-note {
+	margin-left: 10px;
+	color: #50575e;
+	vertical-align: middle;
+}
+
+.mpth-footer-credit {
+	margin-top: 10px;
+	color: #646970;
+	font-size: 13px;
+}
